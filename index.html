@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meebits Challenge</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Roboto:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <div id="hud">
+            <div class="hud-item">LEVEL <span id="level-display">1</span></div>
+            <div class="hud-item title"></div>
+            <div class="hud-item">BITS <span id="chips-display">0</span></div>
+            <span id="music-btn" class="hud-item" style="cursor:pointer; font-size: 20px;">🔇</span>
+        </div>
+
+        <div id="game-area">
+            <canvas id="gameCanvas" width="320" height="320"></canvas>
+            <div id="message-overlay" class="hidden">
+                <h1 id="message-title">LEVEL COMPLETE</h1>
+                <p id="message-subtitle">Press ENTER to continue</p>
+            </div>
+
+            <div id="start-screen">
+                <div class="logo">MEEB'S QUEST</div>
+                <div class="instructions">
+                    <p>Collect all BITS to open the PORTAL.</p>
+                    <p>Reach the EXIT to win.</p>
+                    <div class="controls">
+                        <span>⬆️⬇️⬅️➡️</span>
+                        <p>to move</p>
+                    </div>
+                </div>
+                <button id="start-btn">START GAME</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+
+</html>
